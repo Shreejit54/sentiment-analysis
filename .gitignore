@@ -1,0 +1,24 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Datasets and generated CSV files
+data/
+*.csv
+
+# Ignore all experimental model files
+models/*
+
+# Include only the final application model
+!models/final_sentiment_model_v8.pkl
+
+# Sensitive information
+.env
+secrets/
+
+# Temporary files
+*.log
+.DS_Store
